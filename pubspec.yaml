@@ -1,0 +1,252 @@
+name: flexfit7
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  font_awesome_flutter: ^10.5.0  
+  buttons_tabbar: ^1.3.15
+  video_player: ^2.10.0
+  youtube_player_iframe: ^5.2.1
+  provider: ^6.1.2
+  intl: ^0.20.2
+  sqflite: ^2.4.2
+  
+
+
+ 
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+     - assets/images/Heart_Beat.png
+
+     #images 10 minutes exercise
+     - assets/images/ten_min/image1.png
+     - assets/images/ten_min/image2.png
+     - assets/images/ten_min/image3.png
+     - assets/images/ten_min/image4.png
+     - assets/images/ten_min/image5.png
+
+     #images 15 minutes exercise
+     - assets/images/fiveteen/image1.png
+     - assets/images/fiveteen/image3.png
+     - assets/images/fiveteen/image4.png
+     - assets/images/fiveteen/image5.png
+     - assets/images/fiveteen/imagee2.png   
+
+
+
+
+     #images 20 minutes exercise
+     - assets/images/twenty_min/image1.png
+     - assets/images/twenty_min/image2.png
+     - assets/images/twenty_min/image3.png
+     - assets/images/twenty_min/image4.png
+     - assets/images/twenty_min/image5.png
+
+
+     #images 30 minutes exercise
+     - assets/images/twirty_min/image1.png
+     - assets/images/twirty_min/image2.png
+     - assets/images/twirty_min/image3.png
+     - assets/images/twirty_min/image4.png
+     - assets/images/twirty_min/image5.png
+     - assets/images/twirty_min/image6.png
+
+
+     #images 60 minutes exercise
+     - assets/images/sixty_min/image1.png
+     - assets/images/sixty_min/image2.png
+     - assets/images/sixty_min/image3.png
+     - assets/images/sixty_min/image4.png
+     - assets/images/sixty_min/image5.png
+
+
+     #images chester exercise
+     - assets/images/chest_training/image1.png
+     - assets/images/chest_training/image2.png
+     - assets/images/chest_training/image3.png
+     - assets/images/chest_training/image4.png
+     - assets/images/chest_training/image5.png
+
+
+     #images arms exercise
+     - assets/images/arms_training/image1.png
+     - assets/images/arms_training/image2.png
+     - assets/images/arms_training/image3.png
+     - assets/images/arms_training/image4.png
+     - assets/images/arms_training/image5.png
+
+
+     #images abdomen exercise
+     - assets/images/abdmen/image1.png
+     - assets/images/abdmen/image2.png
+     - assets/images/abdmen/image3.png
+     - assets/images/abdmen/image4.png
+     - assets/images/abdmen/image5.png
+
+
+     #images legs
+     - assets/images/legs_training/image1.png
+     - assets/images/legs_training/image2.png
+     - assets/images/legs_training/image3.png
+     - assets/images/legs_training/image4.png
+     - assets/images/legs_training/image5.png
+
+
+
+     #images mobility
+     - assets\images\mobility\image1.png
+     - assets\images\mobility\image2.png
+     - assets\images\mobility\image3.png
+     - assets\images\mobility\image4.png
+     - assets\images\mobility\image5.png
+
+
+     #images elderly
+     - assets/images/elderly/image1.png
+     - assets/images/elderly/image2.png
+     - assets/images/elderly/image3.png
+     - assets/images/elderly/image4.png
+     - assets/images/elderly/image5.png
+     - assets/images/elderly/image6.png
+
+     
+     #images pregnant women
+     - assets/images/pregnant_women/image1.png
+     - assets/images/pregnant_women/image2.png
+     - assets/images/pregnant_women/image3.png
+     - assets/images/pregnant_women/image4.png
+     - assets/images/pregnant_women/image5.png
+     - assets/images/pregnant_women/image6.png
+     
+
+
+     #images Break Fest 
+     - assets/images/break_fest/image1.png
+     - assets/images/break_fest/image2.png
+
+     #images lunch 
+     - 'assets/images/lunch/image1.png'
+     - 'assets/images/lunch/image2.png'
+
+
+     #images dinner 
+     - assets/images/dinner/image1.png
+     - assets/images/dinner/image2.png
+
+     #images snack 
+     - assets/images/snack/image1.png
+     - assets/images/snack/image2.png
+
+
+     #images dessert
+     - assets/images/dessert/image1.png
+     - assets/images/dessert/image2.png
+
+     #images vitamins 
+     - assets/images/vitamins/image1.png
+     - assets/images/vitamins/image2.png
+
+
+     #images mental
+     - assets/images/mental/image1.png
+     - assets/images/mental/image2.png
+     - assets/images/mental/image3.png
+     - assets/images/mental/image4.png
+     - assets/images/mental/image5.png
+     - assets/images/mental/image6.png
+     - assets/images/mental/image7.png
+     - assets/images/mental/image8.png
+     - assets/images/mental/image9.png
+     - assets/images/mental/image10.png
+     - assets/images/mental/image11.png
+     - assets/images/mental/image12.png
+     
+     
+
+
+
+
+     
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/static/Outfit-Bold.ttf
+        - asset: assets/fonts/static/Outfit-Regular.ttf
+
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/static/Inter_18pt-Light.ttf
+        - asset: assets/fonts/static/Inter_18pt-Medium.ttf
+        - asset: assets/fonts/static/Outfit-Bold.ttf
+    
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
